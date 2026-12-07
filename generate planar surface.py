@@ -25,11 +25,11 @@ from rasterio.transform import from_origin
 from rasterio.features import rasterize
 
 # ------------------ USER SETTINGS ------------------
-line_shapefile = r"C:\Users\josie\OneDrive - UCB-O365\Quartz Creek and Restoration\Data\Deer Creek\Area of Interest Vectors\Deer_Creek_Valley_Centerline.shp"
-output_tif = r"C:\Users\josie\OneDrive - UCB-O365\Quartz Creek and Restoration\Data\Deer Creek\Area of Interest Vectors\Deer_Creek_Valley.tif"
+line_shapefile = r"c:\Users\josie\OneDrive - UCB-O365\Quartz Creek and Restoration\Data\Deer Creek\Area of Interest Vectors\deer_creek_centerline.shp"
+output_tif = r"c:\Users\josie\OneDrive - UCB-O365\Quartz Creek and Restoration\Data\Deer Creek\Area of Interest Vectors\Deer_Creek_Valley.tif"
 
-slope = -0.0211             # rise/run; negative = elevation decreases in the direction of line digitization
-start_elevation = 622   # elevation at station = 0 (the start of the line)
+slope = -0.021            # rise/run; negative = elevation decreases in the direction of line digitization
+start_elevation = 625   # elevation at station = 0 (the start of the line)
 
 width_each_side = 500     # buffer distance to either side of the line, in CRS units (e.g. meters)
 cell_size = 0.5           # output raster resolution, in CRS units

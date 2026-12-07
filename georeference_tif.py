@@ -7,10 +7,9 @@ from osgeo import gdal, osr
 # User settings
 # -----------------------------
 
-INPUT_TIF         = r"C:\Users\josie\OneDrive - UCB-O365\Quartz Creek and Restoration\Data\Quartz Creek\Elevation Products\DSM\20260621\20260621-24_quartz_creek_dsm.tif"
-POINTS_FILE       = r"C:\Users\josie\OneDrive - UCB-O365\Quartz Creek and Restoration\Data\Quartz Creek\Elevation Products\DSM\20260621\20260621_to_20250901_gcps.points"
-OUTPUT_TIF        = r"C:\Users\josie\OneDrive - UCB-O365\Quartz Creek and Restoration\Data\Quartz Creek\Elevation Products\DSM\20260621\20260621_Quartz_DSM_aligned_with_20250901.tif"
-
+INPUT_TIF         = r"C:\Users\josie\OneDrive - UCB-O365\Quartz Creek and Restoration\Data\Deer Creek\Elevation Products\DSM\20260623\20260623-24_deer_creek_dsm_clipped.tif"
+POINTS_FILE       = r"C:\Users\josie\OneDrive - UCB-O365\Quartz Creek and Restoration\Data\Deer Creek\Elevation Products\DSM\20260623\202606 to 202509 gcps.points"
+OUTPUT_TIF        = r"C:\Users\josie\OneDrive - UCB-O365\Quartz Creek and Restoration\Data\Deer Creek\Elevation Products\DSM\20260623\20260623-24_deer_creek_dsm_clipped_aligned_with_20250901.tif"
 # Transformation type
 #
 # "poly1" = affine
@@ -18,7 +17,7 @@ OUTPUT_TIF        = r"C:\Users\josie\OneDrive - UCB-O365\Quartz Creek and Restor
 # "poly3" = 3rd-order polynomial
 # "tps"   = Thin Plate Spline
 #
-TRANSFORM = "tps"
+TRANSFORM = "poly3"
 
 # Output compression
 COMPRESS = "LZW"      # LZW, DEFLATE, ZSTD, NONE
